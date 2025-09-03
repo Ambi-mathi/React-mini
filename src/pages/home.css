@@ -1,0 +1,103 @@
+.hero-sec{
+  height: 100vh;
+  background-image: url('../assets/.herosec-img.jpg'); 
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color:black;
+  text-align: center;
+
+}
+
+
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.home-container {
+  width: 100%;
+  min-height: 90vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-content {
+  position: relative;
+  /* top: 35%;
+  left: 10%;
+  z-index: 2; */
+  padding: 60px 20px 20px;
+  text-align: center;
+}
+
+.subheading {
+  letter-spacing: 2px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.car-title {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.price {
+  font-size: 20px;
+  color: #aaa;
+}
+
+.car-stats {
+  /* position: absolute;
+  bottom: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  z-index: 2; */
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-top: 80px;
+}
+
+.car-stats h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.car-stats p {
+  font-size: 14px;
+  color: #aaa;
+}
+@media (max-width: 768px) {
+  .car-title {
+    font-size: 32px;
+  }
+
+  .subheading {
+    font-size: 12px;
+  }
+
+  .car-stats h2 {
+    font-size: 18px;
+  }
+
+  .car-stats p {
+    font-size: 12px;
+  }
+
+  .hero-content {
+    padding: 40px 15px 10px;
+  }
+}
